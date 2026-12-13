@@ -1,9 +1,7 @@
 <div align="center">
 
 <p>
-  <a href="https://officedex.ai/?utm_source=github&utm_medium=org_profile&utm_campaign=readme&utm_content=desktop_logo"><img src="./assets/officedex-app-icon.png" alt="OfficeDex" width="64" height="64" /></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://officecli.io/?utm_source=github&utm_medium=org_profile&utm_campaign=readme&utm_content=cli_logo"><img src="./assets/officecli-logo.png" alt="OfficeCLI" width="64" height="64" /></a>
+  <a href="https://officecli.io/?utm_source=github&utm_medium=org_profile&utm_campaign=readme&utm_content=header_logo"><img src="./assets/logo.png" alt="OfficeCLI & OfficeDex" width="72" height="72" /></a>
 </p>
 
 # OfficeCLI · OfficeDex
